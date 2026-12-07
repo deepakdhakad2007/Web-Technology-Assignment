@@ -1,0 +1,8 @@
+<nationalParks>
+  <park id="1"><name>Jim Corbett</name><state>Uttarakhand</state><established>1936</established><famousFor>Bengal tiger, elephants</famousFor><bestTime>Nov-Jun</bestTime></park>
+  <park id="2"><name>Kanha</name><state>Madhya Pradesh</state><established>1955</established><famousFor>Barasingha, tiger</famousFor><bestTime>Nov-Jun</bestTime></park>
+  <park id="3"><name>Bandhavgarh</name><state>Madhya Pradesh</state><established>1968</established><famousFor>High tiger density</famousFor><bestTime>Oct-Jun</bestTime></park>
+  <park id="4"><name>Ranthambore</name><state>Rajasthan</state><established>1980</established><famousFor>Tigers near an old fort</famousFor><bestTime>Oct-Jun</bestTime></park>
+  <park id="5"><name>Kaziranga</name><state>Assam</state><established>1974</established><famousFor>One-horned rhinoceros</famousFor><bestTime>Nov-Apr</bestTime></park>
+  <park id="6"><name>Gir</name><state>Gujarat</state><established>1975</established><famousFor>Asiatic lion</famousFor><bestTime>Dec-Mar</bestTime></park>
+</nationalParks>

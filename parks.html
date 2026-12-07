@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Parks | National Parks Explorer</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">National Parks Explorer</a>
+  <nav id="nav">
+    <a href="index.html">Home</a>
+    <a href="parks.html">Parks</a>
+    <a href="wildlife.html">Wildlife</a>
+    <a href="guidelines.html">Guidelines</a>
+    <a href="contact.html">Plan a Visit</a>
+  </nav>
+</header>
+<main>
+<section>
+  <h1>National parks</h1>
+  <form class="tools" onsubmit="return false;">
+    <input type="search" id="search" oninput="searchParks()" placeholder="Search by park, animal or month" aria-label="Search parks">
+    <select id="state" onchange="searchParks()" aria-label="Filter by state">
+      <option value="">All states</option>
+      <option>Assam</option><option>Gujarat</option><option>Madhya Pradesh</option><option>Rajasthan</option><option>Uttarakhand</option>
+    </select>
+  </form>
+  <p id="count" aria-live="polite">6 park(s) shown</p>
+  <div class="wrap">
+  <table id="parkTable">
+    <caption>Popular national parks in India</caption>
+    <thead><tr><th>Park</th><th>State</th><th>Established</th><th>Famous for</th><th>Best time</th></tr></thead>
+    <tbody>
+      <tr><td>Jim Corbett</td><td>Uttarakhand</td><td>1936</td><td>Bengal tiger, elephants</td><td>Nov-Jun</td></tr>
+      <tr><td>Kanha</td><td>Madhya Pradesh</td><td>1955</td><td>Barasingha, tiger</td><td>Nov-Jun</td></tr>
+      <tr><td>Bandhavgarh</td><td>Madhya Pradesh</td><td>1968</td><td>High tiger density</td><td>Oct-Jun</td></tr>
+      <tr><td>Ranthambore</td><td>Rajasthan</td><td>1980</td><td>Tigers near an old fort</td><td>Oct-Jun</td></tr>
+      <tr><td>Kaziranga</td><td>Assam</td><td>1974</td><td>One-horned rhinoceros</td><td>Nov-Apr</td></tr>
+      <tr><td>Gir</td><td>Gujarat</td><td>1975</td><td>Asiatic lion</td><td>Dec-Mar</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<section>
+  <h2>Park data in XML</h2>
+  <p>The same information is stored in <a href="parks.xml" target="_blank">parks.xml</a>. Open it in the browser. If the data shows as a tree without any error, the XML file is well-formed.</p>
+</section>
+</main>
+<footer><p>&copy; 2026 National Parks Explorer. Lab project by Deepak Dhakad (BTTC26O1037)</p></footer>
+</body>
+</html>

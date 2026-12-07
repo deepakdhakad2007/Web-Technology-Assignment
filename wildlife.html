@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Wildlife | National Parks Explorer</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">National Parks Explorer</a>
+  <nav id="nav">
+    <a href="index.html">Home</a>
+    <a href="parks.html">Parks</a>
+    <a href="wildlife.html">Wildlife</a>
+    <a href="guidelines.html">Guidelines</a>
+    <a href="contact.html">Plan a Visit</a>
+  </nav>
+</header>
+<main>
+<section>
+  <h1>Wildlife of the parks</h1>
+  <div role="group" aria-label="Filter by group">
+    <button type="button" class="filter" onclick="filterAnimals('all')">All</button>
+    <button type="button" class="filter" onclick="filterAnimals('Mammal')">Mammals</button>
+    <button type="button" class="filter" onclick="filterAnimals('Bird')">Birds</button>
+    <button type="button" class="filter" onclick="filterAnimals('Reptile')">Reptiles</button>
+  </div>
+  <div class="cards">
+    <article class="card animal" data-cat="Mammal"><h3>Bengal tiger</h3><p><em>Panthera tigris tigris</em></p><p>India's largest cat, best spotted at dawn near waterholes.</p><p>Status: Endangered</p></article>
+    <article class="card animal" data-cat="Mammal"><h3>Asian elephant</h3><p><em>Elephas maximus</em></p><p>Lives in herds led by the oldest female.</p><p>Status: Endangered</p></article>
+    <article class="card animal" data-cat="Mammal"><h3>Indian rhinoceros</h3><p><em>Rhinoceros unicornis</em></p><p>Grazes in the grasslands of Kaziranga.</p><p>Status: Vulnerable</p></article>
+    <article class="card animal" data-cat="Bird"><h3>Indian peafowl</h3><p><em>Pavo cristatus</em></p><p>India's national bird, famous for the male's fan of feathers.</p><p>Status: Least Concern</p></article>
+    <article class="card animal" data-cat="Bird"><h3>Great hornbill</h3><p><em>Buceros bicornis</em></p><p>A large forest bird with a bright casque on its bill.</p><p>Status: Vulnerable</p></article>
+    <article class="card animal" data-cat="Reptile"><h3>Gharial</h3><p><em>Gavialis gangeticus</em></p><p>A fish-eating crocodilian with a long, narrow snout.</p><p>Status: Critically Endangered</p></article>
+  </div>
+</section>
+</main>
+<footer><p>&copy; 2026 National Parks Explorer. Lab project by Deepak Dhakad (BTTC26O1037)</p></footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Guidelines | National Parks Explorer</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">National Parks Explorer</a>
+  <nav id="nav">
+    <a href="index.html">Home</a>
+    <a href="parks.html">Parks</a>
+    <a href="wildlife.html">Wildlife</a>
+    <a href="guidelines.html">Guidelines</a>
+    <a href="contact.html">Plan a Visit</a>
+  </nav>
+</header>
+<main>
+<section>
+  <h1>Visitor guidelines</h1>
+  <h2>Safari rules</h2>
+  <ol>
+    <li>Stay inside the vehicle unless a guide says it is safe.</li>
+    <li>Keep a safe distance and never feed or touch animals.</li>
+    <li>Speak softly and switch off flash photography.</li>
+    <li>Carry out all plastic and never litter.</li>
+    <li>Do not light fires or smoke inside the park.</li>
+    <li>Follow the park timings and your guide's instructions.</li>
+  </ol>
+</section>
+<section>
+  <h2>Packing checklist</h2>
+  <ul class="check-list">
+    <li><label><input type="checkbox" class="check" onchange="updateProgress()"> Entry permit and photo ID</label></li>
+    <li><label><input type="checkbox" class="check" onchange="updateProgress()"> Earth-toned clothing</label></li>
+    <li><label><input type="checkbox" class="check" onchange="updateProgress()"> Water bottle and snacks</label></li>
+    <li><label><input type="checkbox" class="check" onchange="updateProgress()"> Sunscreen and hat</label></li>
+    <li><label><input type="checkbox" class="check" onchange="updateProgress()"> Binoculars or camera</label></li>
+    <li><label><input type="checkbox" class="check" onchange="updateProgress()"> Basic first-aid kit</label></li>
+  </ul>
+  <progress id="bar" max="100" value="0">0%</progress>
+  <p id="pct" aria-live="polite">0% ready</p>
+</section>
+<aside><strong>Emergency:</strong> call 112 or contact the park office at the gate.</aside>
+</main>
+<footer><p>&copy; 2026 National Parks Explorer. Lab project by Deepak Dhakad (BTTC26O1037)</p></footer>
+</body>
+</html>
